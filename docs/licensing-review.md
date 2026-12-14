@@ -1,6 +1,6 @@
 # HFX schema review: dataset licensing support (issue #12)
 
-Status: review and proposal only. No schema file, version or release is changed here.
+Status: accepted by the maintainer on 2026-12-14 and implemented in schema 0.2.0 (unreleased, not tagged).
 Policy reviewed: SIP Open Science and Licensing Policy, `policies/LICENSING.md` in the
 organization `.github` repository (1.0-draft, proposed, not approved, not in force).
 Schema reviewed: `hfx.schema.json` (identical to `schema/0_1_1/hfx.schema.json`, version 0.1.1).
@@ -47,7 +47,7 @@ Notes on what is fine: the `identifier` description already points to SPDX, `nam
 `licenseDescription` can carry a custom license in human terms, and an optional `license`
 keeps existing documents valid.
 
-## Proposal (for a follow-up issue, not applied here)
+## Proposal (accepted, implemented in 0.2.0)
 
 All changes are additive and optional, so documents valid under 0.1.1 stay valid. Suggested
 for the next minor schema version (0.1.2 or 0.2.0, maintainers' call).

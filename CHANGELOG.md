@@ -74,7 +74,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Versioning note
 
-The schema `version` constant is intentionally left at `0.1.1`. Because
+Superseded by 0.2.0: the root schema's `version` const is now `0.2.0`, and 0.1.1
+documents validate against the frozen `schema/0_1_1/hfx.schema.json`.
+
+Original note: the schema `version` constant was intentionally left at `0.1.1`. Because
 `properties.version` is a strict `const`, bumping it to `0.1.2` would cause the
 new schema to *reject* every existing document that declares
 `"version": "0.1.1"`. This correction is backward-compatible — it only makes
